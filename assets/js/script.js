@@ -60,7 +60,7 @@ const observer = new IntersectionObserver((entries) => {
 
 // Observar elementos para animaciones
 const animatedElements = document.querySelectorAll(
-    '.service-card, .value-item, .testimonial-card, .about-content, .contact-content'
+    '.service-card, .value-item, .about-content, .contact-content'
 );
 
 animatedElements.forEach(el => {
@@ -486,7 +486,7 @@ function initScrollDownArrow() {
     }
 }
 
-console.log('🏗️ Constructora LASVER SPA - Sitio web cargado correctamente');
+console.log('🏗️ Constructora LASVER spa - Sitio web cargado correctamente');
 console.log('📞 Contacto: +56 9 8921 9705');
 console.log('📧 Email: plastrav@lasver.cl');
 console.log('🚀 Botones flotantes inicializados');
